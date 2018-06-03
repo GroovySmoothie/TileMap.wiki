@@ -1,11 +1,19 @@
 Dungeon Map Generator
+
 Variables:
+
 Map Width: How wide the map will be
+
 Map Height: How tall the map will be
+
 Room Width Min/Max: The range of values of the room’s random width
+
 Room Height Min/Max: The range of values of the room’s random height
+
 Num Rooms: Maximum Number of rooms in the map
-Max Fails: When placing a room, if it would overlap with another room it will fail and try again. Once this number of fails is reached it won’t try placing any more rooms even if Num Rooms isn’t reached
+
+Max Fails: When placing a room, if it would overlap with another room it will fail and try again. Once this number of 
+fails is reached it won’t try placing any more rooms even if Num Rooms isn’t reached
 
 Instructions:
 1.	Tweak the variables
